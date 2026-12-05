@@ -2,11 +2,11 @@
 
 **Senior Analytical Engineer @ Money Fellows (fintech) · Cairo, Egypt**
 
-Nearly 7 years in data. I design Kimball dimensional models and daily and monthly data marts on a 3,000+ table cloud data warehouse, orchestrated with Apache Airflow and protected by automated data-quality and reconciliation controls.
+Nearly 7 years in data. I design Kimball dimensional models and daily and monthly data marts on a large cloud data warehouse, orchestrated with Apache Airflow and protected by automated data-quality and reconciliation controls.
 
-- Built a nine-layer SQL pipeline that cut a multi-week financial reconciliation to under 30 minutes, aligned with Finance month-end close
+- Built a SQL pipeline that cut a multi-week financial reconciliation to under 30 minutes, aligned with month-end close
 - Reduced warehouse costs by 40% through SQL optimization, partitioning and clustering
-- Engineered 15+ batch and streaming pipelines ingesting 20–30 GB per day into BigQuery
+- Engineered 15+ batch and streaming pipelines with Apache Airflow
 - Deliver feature and training datasets for data science and ML models
 
 [LinkedIn](https://www.linkedin.com/in/mohammadfahmy/) · [Portfolio](https://mohammadelsayedfahmy.github.io/) · [Kaggle](https://www.kaggle.com/mohammadelsayedfahmy) · [LeetCode](https://leetcode.com/mohammadfahmyp/) · [X](https://twitter.com/amszoll) · [Email](mailto:mohammadelsayedfahmy@gmail.com)
