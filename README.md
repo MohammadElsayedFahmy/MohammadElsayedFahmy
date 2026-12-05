@@ -19,7 +19,7 @@ Nearly 7 years in data. I design Kimball dimensional models and daily and monthl
 
 **Data engineering:** Apache Airflow · Dataform · ETL/ELT · batch and streaming · Pub/Sub · API integrations · Docker · CI/CD
 
-**Cloud:** Google Cloud in production (BigQuery, Cloud Run, Cloud Storage, Pub/Sub) · AWS (S3, Glue, Redshift; AWS Data Engineer – Associate in progress)
+**Cloud:** Google Cloud in production (BigQuery, Cloud Run, Cloud Storage, Pub/Sub) · AWS (applied in analytics; S3, Glue and Redshift in training for AWS Data Engineer – Associate)
 
 **Data quality and governance:** assertions · reconciliation controls · PII masking and access control · data dictionaries · lineage
 
